@@ -28,3 +28,4 @@ export async function getRecentVideos(limit: number = 10) {
   if (!res.ok) throw new Error('Failed to fetch recent videos');
   return res.json();
 }
+
